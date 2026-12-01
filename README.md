@@ -1,5 +1,9 @@
 # Orion OAuth 2.0 客户端 SDK（PHP）
 
+[![Latest Stable Version](https://img.shields.io/packagist/v/augustdai/jyim-oauth2-php.svg)](https://packagist.org/packages/augustdai/jyim-oauth2-php)
+[![Total Downloads](https://img.shields.io/packagist/dt/augustdai/jyim-oauth2-php.svg)](https://packagist.org/packages/augustdai/jyim-oauth2-php)
+[![PHP Version](https://img.shields.io/packagist/php-v/augustdai/jyim-oauth2-php.svg)](https://packagist.org/packages/augustdai/jyim-oauth2-php)
+
 对接 [Orion 公众账号平台](https://oauth2.amin.wiki) 的官方 PHP SDK。
 封装授权码流程、PKCE、id_token 本地验签、令牌刷新轮换与撤销。
 
