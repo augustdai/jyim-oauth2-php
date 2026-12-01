@@ -1,7 +1,7 @@
 # 发布 SDK 到 Packagist
 
 本仓库已按 Composer 库规范整理好元数据，剩下的是「打 tag → 推远端 → 提交 Packagist」三步。
-Packagist 需要**仓库可公开访问**（Gitee 或 GitHub 均可，Gitee 需在 Packagist 里配置镜像）。
+Packagist 需要**仓库可公开访问**。本仓库托管在 GitHub：`https://github.com/augustdai/jyim-oauth2-php`。
 
 ---
 
@@ -32,7 +32,7 @@ unzip -l /tmp/dist/*.zip | head -30
 git add -A
 git commit -m "chore: 发布 v1.0.0"
 git tag -a v1.0.0 -m "v1.0.0 首个稳定版"
-git push origin master --tags
+git push origin main --tags
 ```
 
 > 版本号遵循语义化版本：修 bug 发 `1.0.1`，加能力发 `1.1.0`，破坏性改动发 `2.0.0`。
@@ -44,18 +44,20 @@ git push origin master --tags
 
 1. 用 GitHub / Gitee 账号登录 <https://packagist.org>
 2. 打开 <https://packagist.org/packages/submit>
-3. 填仓库地址：`https://gitee.com/orion-jyim/oauth2-client-php`
+3. 填仓库地址：`https://github.com/augustdai/jyim-oauth2-php`
 4. 点 **Check** → **Submit**
 5. 首次提交后建议给仓库加 **webhook**，之后打 tag 自动更新版本：
-   - 页面里复制 `https://packagist.org/api/gitee?username=<你的用户名>&apiToken=<你的 token>`
-   - 到 Gitee 仓库 → 管理 → WebHook → 添加，勾选 Push Tag
+   - 页面里复制 `https://packagist.org/api/github?username=<你的用户名>&apiToken=<你的 token>`
+   - 到 GitHub 仓库 → Settings → Webhooks → Add webhook，
+     Payload URL 填上面的地址，Content type 选 `application/json`，
+     事件只勾 **Let me select individual events** → **Branch or tag creation**
 
 ---
 
 ## 3. 安装验证
 
 ```bash
-composer require orion-jyim/oauth2-client
+composer require augustdai/jyim-oauth2-php
 ```
 
 最小用法：
@@ -76,7 +78,7 @@ $config = Config::fromArray([
 $client = new Client($config, new SessionStateStore());
 ```
 
-> 目录里 `composer.json` 的 `name` 字段决定包名，当前是 `orion-jyim/oauth2-client`。
+> 目录里 `composer.json` 的 `name` 字段决定包名，当前是 `augustdai/jyim-oauth2-php`。
 > 若要改包名，必须在**第一次提交 Packagist 之前**改完——包名一旦注册不能改。
 
 ---
@@ -92,7 +94,7 @@ git commit -am "feat: xxx"
 
 # 3. 打 tag 推送
 git tag -a v1.1.0 -m "v1.1.0"
-git push origin master --tags
+git push origin main --tags
 ```
 
 配了 webhook 的话，推 tag 后 Packagist 会在几秒内自动拉取新版本；

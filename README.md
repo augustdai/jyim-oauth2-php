@@ -14,7 +14,7 @@
 ### 方式一：Packagist（已发布时）
 
 ```bash
-composer require orion-jyim/oauth2-client
+composer require augustdai/jyim-oauth2-php
 ```
 
 ### 方式二：VCS 仓库（当前推荐）
@@ -26,17 +26,17 @@ composer require orion-jyim/oauth2-client
     "repositories": [
         {
             "type": "vcs",
-            "url": "git@gitee.com:orion-jyim/oauth2-client-php.git"
+            "url": "git@github.com:augustdai/jyim-oauth2-php.git"
         }
     ],
     "require": {
-        "orion-jyim/oauth2-client": "^1.0"
+        "augustdai/jyim-oauth2-php": "^1.0"
     }
 }
 ```
 
 ```bash
-composer update orion-jyim/oauth2-client
+composer update augustdai/jyim-oauth2-php
 ```
 
 ### 方式三：本地路径（联调/私有部署）
@@ -47,7 +47,7 @@ composer update orion-jyim/oauth2-client
         { "type": "path", "url": "../oauth2-client-php" }
     ],
     "require": {
-        "orion-jyim/oauth2-client": "*"
+        "augustdai/jyim-oauth2-php": "*"
     }
 }
 ```

@@ -1,5 +1,5 @@
 {
-    "name": "orion-jyim/oauth2-client",
+    "name": "augustdai/jyim-oauth2-php",
     "description": "PHP SDK for the Orion OAuth 2.0 / OpenID Connect public account platform (authorization code, PKCE, id_token verification)",
     "type": "library",
     "license": "MIT",
@@ -11,7 +11,7 @@
         "pkce",
         "orion"
     ],
-    "homepage": "https://gitee.com/orion-jyim/oauth2-client-php",
+    "homepage": "https://github.com/augustdai/jyim-oauth2-php",
     "authors": [
         {
             "name": "Orion Team",
@@ -19,8 +19,8 @@
         }
     ],
     "support": {
-        "issues": "https://gitee.com/orion-jyim/oauth2-client-php/issues",
-        "source": "https://gitee.com/orion-jyim/oauth2-client-php",
+        "issues": "https://github.com/augustdai/jyim-oauth2-php/issues",
+        "source": "https://github.com/augustdai/jyim-oauth2-php",
         "docs": "https://oauth2.amin.wiki/docs"
     },
     "require": {
