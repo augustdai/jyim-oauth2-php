@@ -1,0 +1,66 @@
+{
+    "name": "orion-jyim/oauth2-client",
+    "description": "PHP SDK for the Orion OAuth 2.0 / OpenID Connect public account platform (authorization code, PKCE, id_token verification)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "oauth2",
+        "oidc",
+        "openid-connect",
+        "sso",
+        "pkce",
+        "orion"
+    ],
+    "homepage": "https://gitee.com/orion-jyim/oauth2-client-php",
+    "authors": [
+        {
+            "name": "Orion Team",
+            "email": "dev@orion-jyim.dev"
+        }
+    ],
+    "support": {
+        "issues": "https://gitee.com/orion-jyim/oauth2-client-php/issues",
+        "source": "https://gitee.com/orion-jyim/oauth2-client-php",
+        "docs": "https://oauth2.amin.wiki/docs"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-openssl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0 || ^11.0"
+    },
+    "suggest": {
+        "ext-sodium": "如需校验更现代的签名算法"
+    },
+    "autoload": {
+        "psr-4": {
+            "OrionJYIM\\OAuth2Client\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "OrionJYIM\\OAuth2Client\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/integration.php"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": false
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "archive": {
+        "exclude": [
+            "/vendor",
+            "/docs",
+            "/.gitignore",
+            "/.gitattributes",
+            "/composer.lock"
+        ]
+    }
+}
